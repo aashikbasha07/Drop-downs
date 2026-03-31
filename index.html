@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap 4 Dropdowns Example</title>
+
+  <!-- Bootstrap 4 CSS -->
+  <link rel="stylesheet"
+    href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+
+<div class="container p-5">
+  <h2>Bootstrap 4 Dropdown Examples</h2>
+
+  <!-- 1. Basic Dropdown -->
+  <div class="mb-4">
+    <h5>Basic Dropdown</h5>
+    <div class="dropdown">
+      <button class="btn btn-primary dropdown-toggle" type="button"
+              id="basicDropdown" data-toggle="dropdown">
+        Basic Dropdown
+      </button>
+      <div class="dropdown-menu">
+        <a class="dropdown-item" href="#">Action</a>
+        <a class="dropdown-item" href="#">Another action</a>
+        <a class="dropdown-item" href="#">Something else here</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Dropdown with Divider + Header -->
+  <div class="mb-4">
+    <h5>Dropdown with Header & Divider</h5>
+    <div class="dropdown">
+      <button class="btn btn-secondary dropdown-toggle" type="button"
+              id="dividerDropdown" data-toggle="dropdown">
+        With Header & Divider
+      </button>
+      <div class="dropdown-menu">
+        <h6 class="dropdown-header">Dropdown Header</h6>
+        <a class="dropdown-item" href="#">Item 1</a>
+        <a class="dropdown-item" href="#">Item 2</a>
+        <div class="dropdown-divider"></div>
+        <a class="dropdown-item" href="#">Separated item</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Split Button Dropdown -->
+  <div class="mb-4">
+    <h5>Split Button Dropdown</h5>
+    <div class="btn-group">
+      <button type="button" class="btn btn-success">Split Dropdown</button>
+      <button type="button" class="btn btn-success dropdown-toggle dropdown-toggle-split"
+              data-toggle="dropdown">
+        <span class="sr-only">Toggle Dropdown</span>
+      </button>
+      <div class="dropdown-menu">
+        <a class="dropdown-item" href="#">Menu Item 1</a>
+        <a class="dropdown-item" href="#">Menu Item 2</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Right-Aligned Dropdown -->
+  <div class="mb-4">
+    <h5>Right-Aligned Dropdown</h5>
+    <div class="dropdown">
+      <button class="btn btn-info dropdown-toggle" type="button"
+              id="rightDropdown" data-toggle="dropdown">
+        Right Aligned
+      </button>
+      <div class="dropdown-menu dropdown-menu-right">
+        <a class="dropdown-item" href="#">Right Action</a>
+        <a class="dropdown-item" href="#">Right Action 2</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Dropup -->
+  <div class="mb-4">
+    <h5>Dropup</h5>
+    <div class="dropup">
+      <button class="btn btn-warning dropdown-toggle" type="button"
+              id="dropupMenu" data-toggle="dropdown">
+        Dropup
+      </button>
+      <div class="dropdown-menu">
+        <a class="dropdown-item" href="#">Up Action</a>
+        <a class="dropdown-item" href="#">Up Action 2</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Dropdown in Navbar -->
+  <div class="mb-4">
+    <h5>Dropdown in Navbar</h5>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <a class="navbar-brand" href="#">Navbar</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#"
+               id="navDropdown" role="button" data-toggle="dropdown">
+              Menu
+            </a>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="#">Action A</a>
+              <a class="dropdown-item" href="#">Action B</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <!-- 7. Dropdown with Colored Items -->
+  <div class="mb-4">
+    <h5>Colored Dropdown Items</h5>
+    <div class="dropdown">
+      <button class="btn btn-dark dropdown-toggle" type="button"
+              id="colorDropdown" data-toggle="dropdown">
+        Colored Items
+      </button>
+      <div class="dropdown-menu">
+        <a class="dropdown-item text-primary" href="#">Blue Text</a>
+        <a class="dropdown-item text-success" href="#">Green Text</a>
+        <a class="dropdown-item text-danger" href="#">Red Text</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Bootstrap 4 JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script
+ src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
